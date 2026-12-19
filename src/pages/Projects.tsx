@@ -72,7 +72,7 @@ const Projects = () => {
             </div>
           </div>
 
-          <Stagger key={`${level}-${track}`} className="mt-10 grid gap-6 lg:grid-cols-2">
+          <Stagger inView={false} className="mt-10 grid gap-6 lg:grid-cols-2">
             {visible.map((project) => (
               <StaggerItem key={project.id} className="h-full">
                 <article className="flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-shadow hover:shadow-xl hover:shadow-ink/5">
