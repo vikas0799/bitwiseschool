@@ -26,12 +26,18 @@ export const Reveal = ({ children, className, delay = 0, y = 24 }: RevealProps) 
   </m.div>
 );
 
-export const Stagger = ({ children, className, gap = 0.08 }: { children: ReactNode; className?: string; gap?: number }) => (
+interface StaggerProps {
+  children: ReactNode;
+  className?: string;
+  gap?: number;
+  inView?: boolean;
+}
+
+export const Stagger = ({ children, className, gap = 0.08, inView = true }: StaggerProps) => (
   <m.div
     className={className}
     initial="hidden"
-    whileInView="show"
-    viewport={VIEWPORT}
+    {...(inView ? { whileInView: 'show', viewport: VIEWPORT } : { animate: 'show' })}
     variants={{ hidden: {}, show: { transition: { staggerChildren: gap } } }}
   >
     {children}
