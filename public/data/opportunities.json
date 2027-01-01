@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-31T07:01:34.205Z",
+ "generatedAt": "2027-01-01T07:26:26.042Z",
  "sources": [
   {
    "name": "Remotive",
    "url": "https://remotive.com",
    "kind": "jobs",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "kind": "jobs",
    "ok": true,
-   "count": 51
+   "count": 48
   },
   {
    "name": "Himalayas",
    "url": "https://himalayas.app",
    "kind": "jobs",
    "ok": true,
-   "count": 12
+   "count": 30
   },
   {
    "name": "Jobicy",
@@ -46,136 +46,719 @@
  ],
  "jobs": [
   {
-   "id": "himalayas-https://himalayas.app/companies/wsp-africa/jobs/senior-transmission-line-engineer-southeast-remote",
-   "title": "Senior Transmission Line Engineer (Southeast) - Remote",
-   "company": "WSP Africa",
-   "url": "https://himalayas.app/companies/wsp-africa/jobs/senior-transmission-line-engineer-southeast-remote?utm_source=api",
+   "id": "himalayas-https://himalayas.app/companies/vorkis-knows-what-employer-wants/jobs/test-jr-qa-manager",
+   "title": "Test Jr. QA Manager",
+   "company": "VORKIS knows what employer wants",
+   "url": "https://himalayas.app/companies/vorkis-knows-what-employer-wants/jobs/test-jr-qa-manager?utm_source=api",
    "location": "United States",
    "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-31T05:40:21.000Z",
+   "fresher": true,
+   "postedAt": "2027-01-01T06:45:48.000Z",
    "source": "Himalayas"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/beyondtrust/jobs/vp-solutions-engineering",
-   "title": "VP, Solutions Engineering",
-   "company": "BeyondTrust",
-   "url": "https://himalayas.app/companies/beyondtrust/jobs/vp-solutions-engineering?utm_source=api",
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/ai-first-ux-ui-graphic-designer-100-remote",
+   "title": "AI-First UX/UI Graphic Designer  (100% remote)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/ai-first-ux-ui-graphic-designer-100-remote?utm_source=api",
+   "location": "Argentina",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-germany",
+   "title": "Full-Stack Developer (Germany)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-germany?utm_source=api",
+   "location": "Germany",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-argentina",
+   "title": "Physics Expert - AI Trainer (Argentina)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-argentina?utm_source=api",
+   "location": "Argentina",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/senior-platform-engineer-human-data",
+   "title": "Senior Platform Engineer, Human Data",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/senior-platform-engineer-human-data?utm_source=api",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/civil-engineering-expert-7254304564",
+   "title": "Civil Engineering Expert",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/civil-engineering-expert-7254304564?utm_source=api",
+   "location": "Argentina, Brazil, Colombia, Ecuador, Mexico, Peru",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/architectural-engineering-expert",
+   "title": "Architectural Engineering Expert",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/architectural-engineering-expert?utm_source=api",
+   "location": "Argentina, Brazil, Colombia, Ecuador, Mexico, Peru",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-ai-trainer-chile",
+   "title": "Chemistry Expert - AI Trainer (Chile)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-ai-trainer-chile?utm_source=api",
+   "location": "Chile",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/chemistry-ai-training-expert-colombia",
+   "title": "Chemistry AI Training Expert (Colombia)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-ai-training-expert-colombia?utm_source=api",
+   "location": "Colombia",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-brazil",
+   "title": "Biology Expert - AI Trainer (Brazil)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-brazil?utm_source=api",
+   "location": "Brazil",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-sweden",
+   "title": "Biology Expert - AI Trainer (Sweden)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-sweden?utm_source=api",
+   "location": "Sweden",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-romania",
+   "title": "Biology Expert - AI Trainer (Romania)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-romania?utm_source=api",
+   "location": "Romania",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-turkey",
+   "title": "Biology Expert - AI Trainer (Turkey)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-turkey?utm_source=api",
+   "location": "Turkey",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-portugal",
+   "title": "Biology Expert - AI Trainer (Portugal)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-portugal?utm_source=api",
+   "location": "Portugal",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-denmark",
+   "title": "Biology Expert - AI Trainer (Denmark)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-denmark?utm_source=api",
+   "location": "Denmark",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-spain",
+   "title": "Biology Expert - AI Trainer (Spain)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-spain?utm_source=api",
+   "location": "Spain",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-ecuador",
+   "title": "Physics Expert - AI Trainer (Ecuador)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-ecuador?utm_source=api",
+   "location": "Ecuador",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-romania",
+   "title": "Physics Expert - AI Trainer (Romania)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-romania?utm_source=api",
+   "location": "Romania",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-thailand",
+   "title": "Full-Stack Developer (Thailand)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-thailand?utm_source=api",
+   "location": "Thailand",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-mexico",
+   "title": "Physics Expert - AI Trainer (Mexico)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-mexico?utm_source=api",
+   "location": "Mexico",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-turkey",
+   "title": "Full-Stack Developer (Turkey)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-turkey?utm_source=api",
+   "location": "Turkey",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-poland",
+   "title": "Physics Expert - AI Trainer (Poland)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-poland?utm_source=api",
+   "location": "Poland",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-italy",
+   "title": "Full-Stack Developer (Italy)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-italy?utm_source=api",
+   "location": "Italy",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-romania",
+   "title": "Full-Stack Developer - AI Trainer (Romania)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-romania?utm_source=api",
+   "location": "Romania",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/ai-coding-evaluator",
+   "title": "AI Coding Evaluator",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/ai-coding-evaluator?utm_source=api",
+   "location": "Argentina, Brazil, Chile, Colombia, Czechia, Ecuador, Estonia, France, Germany, Italy, Mexico, Paraguay, Peru, Poland, Portugal, Spain, Uruguay",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/lead-ai-engineering-instructor",
+   "title": "Lead AI Engineering Instructor",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/lead-ai-engineering-instructor?utm_source=api",
+   "location": "Argentina",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/software-engineer-mid-senior-ai-training-remote-hourly-united-kingdom",
+   "title": "Software Engineer (Mid/Senior), AI Training (Remote, Hourly, United Kingdom)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/software-engineer-mid-senior-ai-training-remote-hourly-united-kingdom?utm_source=api",
    "location": "United Kingdom",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:39:06.000Z",
+   "postedAt": "2027-01-01T06:40:03.000Z",
    "source": "Himalayas"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/mindex/jobs/data-engineer-remote",
-   "title": "Data Engineer - Remote",
-   "company": "Mindex",
-   "url": "https://himalayas.app/companies/mindex/jobs/data-engineer-remote?utm_source=api",
-   "location": "United States",
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/senior-staff-software-engineer-ai-training-remote-hourly",
+   "title": "Senior/Staff Software Engineer, AI Training (Remote, Hourly)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/senior-staff-software-engineer-ai-training-remote-hourly?utm_source=api",
+   "location": "Canada, Ireland, United Kingdom, United States",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:37:12.000Z",
+   "postedAt": "2027-01-01T06:40:03.000Z",
    "source": "Himalayas"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/quantify-specialty-care/jobs/senior-data-engineer",
-   "title": "Senior Data Engineer",
-   "company": "Quantify Specialty Care",
-   "url": "https://himalayas.app/companies/quantify-specialty-care/jobs/senior-data-engineer?utm_source=api",
-   "location": "India",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-31T05:36:45.000Z",
-   "source": "Himalayas"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/enabled-energy/jobs/sales-engineer",
-   "title": "Sales Engineer",
-   "company": "Enabled Energy",
-   "url": "https://himalayas.app/companies/enabled-energy/jobs/sales-engineer?utm_source=api",
-   "location": "United States",
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/senior-staff-software-engineer-ai-training-remote-hourly-ireland",
+   "title": "Senior/Staff Software Engineer, AI Training (Remote, Hourly, Ireland)",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/senior-staff-software-engineer-ai-training-remote-hourly-ireland?utm_source=api",
+   "location": "Ireland",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:28:07.000Z",
+   "postedAt": "2027-01-01T06:40:03.000Z",
    "source": "Himalayas"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/alun/jobs/desenvolvedor-a-mobile-pleno-react-native",
-   "title": "Desenvolvedor(a) Mobile Pleno - React Native",
-   "company": "Alun",
-   "url": "https://himalayas.app/companies/alun/jobs/desenvolvedor-a-mobile-pleno-react-native?utm_source=api",
+   "id": "himalayas-https://himalayas.app/companies/anyone-ai/jobs/chip-design-engineer-task-hardening-evals",
+   "title": "Chip Design Engineer – Task Hardening & Evals",
+   "company": "Anyone AI",
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/chip-design-engineer-task-hardening-evals?utm_source=api",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T06:40:03.000Z",
+   "source": "Himalayas"
+  },
+  {
+   "id": "jobicy-174110",
+   "title": "Engineering Manager - Stock Trading App",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/174110-engineering-manager-stock-trading-app-2",
+   "location": "Hong Kong",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T03:26:29.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174109",
+   "title": "Engineering Manager - AI-Native Email App",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/174109-engineering-manager-ai-native-email-app-2",
+   "location": "Hong Kong",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T03:26:28.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174098",
+   "title": "Backend Software Engineer — Secure Mission Systems",
+   "company": "Rackner",
+   "url": "https://jobicy.com/jobs/174098-backend-software-engineer-secure-mission-systems-2",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T02:12:08.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174096",
+   "title": "Test Engineer (Cloud & Data Systems)",
+   "company": "MKS2 Technologies",
+   "url": "https://jobicy.com/jobs/174096-test-engineer-cloud-data-systems",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T02:12:06.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174094",
+   "title": "AI Engineer — Federal Health IT",
+   "company": "Rackner",
+   "url": "https://jobicy.com/jobs/174094-ai-engineer-federal-health-it-2",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T02:12:03.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174087",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "company": "GitLab",
+   "url": "https://jobicy.com/jobs/174087-backend-engineer-go-primitives-workflow-engine-2",
+   "location": "UK",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T01:27:47.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174086",
+   "title": "Senior Backend Software Engineer | CX Tech",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/174086-senior-backend-software-engineer-cx-tech",
    "location": "Brazil",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:20:55.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T01:27:35.000Z",
+   "source": "Jobicy"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/alun/jobs/professor-a-de-graduacao-software-total-experience-design-poa",
-   "title": "Professor(a) de Graduação - Software & Total Experience Design (POA)",
-   "company": "Alun",
-   "url": "https://himalayas.app/companies/alun/jobs/professor-a-de-graduacao-software-total-experience-design-poa?utm_source=api",
-   "location": "Brazil",
+   "id": "jobicy-174085",
+   "title": "Backend Product Software Engineer",
+   "company": "Dropbox",
+   "url": "https://jobicy.com/jobs/174085-backend-product-software-engineer",
+   "location": "Mexico",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:20:13.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T01:27:16.000Z",
+   "source": "Jobicy"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/dot-group/jobs/analista-de-testes-qa-senior",
-   "title": "Analista de Testes (QA) Sênior",
-   "company": "DOT Group",
-   "url": "https://himalayas.app/companies/dot-group/jobs/analista-de-testes-qa-senior?utm_source=api",
-   "location": "Brazil",
+   "id": "jobicy-174082",
+   "title": "Staff Software Engineer, Windows/Enterprise",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/174082-staff-software-engineer-windows-enterprise-2",
+   "location": "Finland",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:18:45.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T01:17:06.000Z",
+   "source": "Jobicy"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/simx-inc/jobs/senior-web-engineer",
-   "title": "Senior Web Engineer",
-   "company": "SimX, Inc.",
-   "url": "https://himalayas.app/companies/simx-inc/jobs/senior-web-engineer?utm_source=api",
-   "location": "United States",
+   "id": "jobicy-174081",
+   "title": "Forward Deployed Engineer, APJ",
+   "company": "Arize AI",
+   "url": "https://jobicy.com/jobs/174081-forward-deployed-engineer-apj-2",
+   "location": "Singapore",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:18:31.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T01:16:47.000Z",
+   "source": "Jobicy"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/ascendion/jobs/senior-qa-tester-2",
-   "title": "Senior QA Tester-2",
-   "company": "Ascendion",
-   "url": "https://himalayas.app/companies/ascendion/jobs/senior-qa-tester-2?utm_source=api",
-   "location": "India",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-31T05:18:11.000Z",
-   "source": "Himalayas"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/vivosense-inc/jobs/software-engineer-in-test",
-   "title": "Software Engineer in Test",
-   "company": "VivoSense, Inc.",
-   "url": "https://himalayas.app/companies/vivosense-inc/jobs/software-engineer-in-test?utm_source=api",
-   "location": "United States",
+   "id": "jobicy-174077",
+   "title": "Senior Software Engineer, Windows/Enterprise",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/174077-senior-software-engineer-windows-enterprise-2",
+   "location": "France",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:17:10.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T01:16:40.000Z",
+   "source": "Jobicy"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/develcode-informatica-ltda/jobs/211-desenvolvedor-full-stack-java-angular-senior",
-   "title": "211 - Desenvolvedor Full Stack (Java/Angular) Sênior",
-   "company": "DEVELCODE INFORMATICA LTDA",
-   "url": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/211-desenvolvedor-full-stack-java-angular-senior?utm_source=api",
-   "location": "Brazil",
+   "id": "jobicy-174074",
+   "title": "Senior Software Engineer, Full Stack | Product Engineering",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/174074-senior-software-engineer-full-stack-product-engineering",
+   "location": "USA",
    "openToIndia": "no",
    "fresher": false,
-   "postedAt": "2026-12-31T05:17:09.000Z",
-   "source": "Himalayas"
+   "postedAt": "2027-01-01T00:12:03.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174073",
+   "title": "Staff Agent Engineer - US Remote",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/174073-staff-agent-engineer-us-remote-2",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:12:01.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174072",
+   "title": "Agent Engineer - US Remote",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/174072-agent-engineer-us-remote",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:12:00.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174063",
+   "title": "Senior Software Engineer (Applied AI)",
+   "company": "Teamworks",
+   "url": "https://jobicy.com/jobs/174063-senior-software-engineer-applied-ai",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:02:31.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174060",
+   "title": "Software Engineering Manager, Insurance (Hands-On) - Canada",
+   "company": "NerdWallet",
+   "url": "https://jobicy.com/jobs/174060-software-engineering-manager-insurance-hands-on-canada",
+   "location": "Canada",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:02:11.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174055",
+   "title": "Software Engineering Manager, Insurance (Hands-On)",
+   "company": "NerdWallet",
+   "url": "https://jobicy.com/jobs/174055-software-engineering-manager-insurance-hands-on",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:02:03.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174054",
+   "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
+   "company": "Qualified Digital",
+   "url": "https://jobicy.com/jobs/174054-principal-applied-ai-engineer-forward-deployed-engineer-2",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2027-01-01T00:02:02.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174017",
+   "title": "Solutions Architect, AdTech",
+   "company": "Wurl",
+   "url": "https://jobicy.com/jobs/174017-solutions-architect-adtech",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T20:11:55.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-174012",
+   "title": "Software Engineer I",
+   "company": "Wurl",
+   "url": "https://jobicy.com/jobs/174012-software-engineer-i",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T20:11:23.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173969",
+   "title": "Senior Parts and Reliability Engineer",
+   "company": "Scout Space",
+   "url": "https://jobicy.com/jobs/173969-senior-parts-and-reliability-engineer",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T19:55:29.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173966",
+   "title": "Senior Mission Systems Engineer",
+   "company": "Scout Space",
+   "url": "https://jobicy.com/jobs/173966-senior-mission-systems-engineer",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T19:53:20.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173899",
+   "title": "Field Application Engineer",
+   "company": "FieldAI",
+   "url": "https://jobicy.com/jobs/173899-field-application-engineer",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T16:06:01.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173833",
+   "title": "Senior Integration Specialist",
+   "company": "CareDx, Inc.",
+   "url": "https://jobicy.com/jobs/173833-senior-integration-specialist",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T11:56:11.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173831",
+   "title": "Senior Developer, Enterprise Tenants and Policies",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/173831-senior-developer-enterprise-tenants-and-policies",
+   "location": "Canada,  USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T11:56:07.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173807",
+   "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+   "company": "Filigran",
+   "url": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
+   "location": "France",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T11:06:37.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173801",
+   "title": "Senior Software Engineer, Ad Platform",
+   "company": "Wurl",
+   "url": "https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T09:50:50.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173795",
+   "title": "Staff Software Engineer, Tech Lead - NetBox Core",
+   "company": "NetBox Labs",
+   "url": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T09:50:42.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173786",
+   "title": "Golang Software Engineer, Commercial Systems",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+   "location": "EMEA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T09:07:13.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173783",
+   "title": "Clinical Database Programmer",
+   "company": "Alimentiv",
+   "url": "https://jobicy.com/jobs/173783-clinical-database-programmer-2",
+   "location": "Canada,  Europe,  USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T09:05:19.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173754",
+   "title": "Senior Software Engineer, Privacy",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/173754-senior-software-engineer-privacy-2",
+   "location": "Finland",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T07:02:51.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173753",
+   "title": "Ads Quality Rater - Thai (Thailand)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173753-ads-quality-rater-thai-thailand-2",
+   "location": "Thailand",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T07:00:37.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173752",
+   "title": "Ads Quality Rater - Malay (Malaysia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173752-ads-quality-rater-malay-malaysia-2",
+   "location": "Malaysia",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T07:00:35.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173733",
+   "title": "Engineering Manager - Mission Critical Systems Integration",
+   "company": "Upchurch",
+   "url": "https://jobicy.com/jobs/173733-engineering-manager-mission-critical-systems-integration",
+   "location": "USA",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T05:50:45.000Z",
+   "source": "Jobicy"
+  },
+  {
+   "id": "jobicy-173719",
+   "title": "Senior Kafka/AWS Integration Engineer",
+   "company": "Oowlish Technology",
+   "url": "https://jobicy.com/jobs/173719-senior-kafka-aws-integration-engineer-2",
+   "location": "Argentina,  Brazil,  Mexico",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T04:56:14.000Z",
+   "source": "Jobicy"
   },
   {
    "id": "jobicy-173698",
@@ -253,6 +836,17 @@
    "fresher": false,
    "postedAt": "2026-12-31T00:53:09.000Z",
    "source": "Jobicy"
+  },
+  {
+   "id": "remoteok-1139611",
+   "title": "Enterprise Account Director, Department of Defense",
+   "company": "Yubico Inc.",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+   "location": "US Only",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-31T00:30:02.000Z",
+   "source": "Remote OK"
   },
   {
    "id": "jobicy-173648",
@@ -387,6 +981,17 @@
    "source": "Jobicy"
   },
   {
+   "id": "remoteok-1139602",
+   "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+   "location": "US Only",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-30T17:15:14.000Z",
+   "source": "Remote OK"
+  },
+  {
    "id": "jobicy-173529",
    "title": "Sterrennacht Catalan - Audio Transcription Adjudicator",
    "company": "Welo Global",
@@ -442,6 +1047,17 @@
    "source": "Jobicy"
   },
   {
+   "id": "remoteok-1139601",
+   "title": "DevOps Engineer (US Remote)",
+   "company": "Motorola Solutions",
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+   "location": "US Only",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-30T17:00:04.000Z",
+   "source": "Remote OK"
+  },
+  {
    "id": "jobicy-173507",
    "title": "Principal Technical Director, Veterans Affairs",
    "company": "Rise8",
@@ -451,6 +1067,17 @@
    "fresher": false,
    "postedAt": "2026-12-30T15:22:33.000Z",
    "source": "Jobicy"
+  },
+  {
+   "id": "remoteok-1139594",
+   "title": "Senior COBOL Programmer, zOS Mainframe",
+   "company": "Unisys",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+   "location": "US Only",
+   "openToIndia": "no",
+   "fresher": false,
+   "postedAt": "2026-12-30T15:15:03.000Z",
+   "source": "Remote OK"
   },
   {
    "id": "jobicy-173482",
@@ -915,160 +1542,6 @@
    "source": "Jobicy"
   },
   {
-   "id": "jobicy-173265",
-   "title": "Sr. Product Engineer, Internal Tools - LATAM",
-   "company": "Luxury Presence",
-   "url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
-   "location": "LATAM",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T22:26:37.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173263",
-   "title": "Senior Full Stack Product Software Engineer",
-   "company": "Dropbox",
-   "url": "https://jobicy.com/jobs/173263-senior-full-stack-product-software-engineer",
-   "location": "Mexico",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T22:16:38.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173239",
-   "title": "Engineer",
-   "company": "Novel",
-   "url": "https://jobicy.com/jobs/173239-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T20:31:41.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173221",
-   "title": "Senior Manager, Design Assurance",
-   "company": "Kairos Power",
-   "url": "https://jobicy.com/jobs/173221-senior-manager-design-assurance",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T19:06:23.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173216",
-   "title": "Full Stack Software Engineer",
-   "company": "BetterHelp",
-   "url": "https://jobicy.com/jobs/173216-full-stack-software-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T19:05:49.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173213",
-   "title": "Staff Software Developer",
-   "company": "Neo Financial",
-   "url": "https://jobicy.com/jobs/173213-staff-software-developer",
-   "location": "Canada",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T19:05:45.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173209",
-   "title": "Optomechanical Engineer",
-   "company": "Scout Space",
-   "url": "https://jobicy.com/jobs/173209-optomechanical-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T18:35:58.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173203",
-   "title": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
-   "company": "Welo Global",
-   "url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
-   "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T18:32:53.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173201",
-   "title": "Fullstack Python Developer - freelance",
-   "company": "Lingaro",
-   "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
-   "location": "Poland",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T18:12:30.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173191",
-   "title": "Sr. Supplier NPI & Industrialization Engineer, Electrical (PCB/PCBA)",
-   "company": "Reliable Robotics Corporation",
-   "url": "https://jobicy.com/jobs/173191-sr-supplier-npi-industrialization-engineer-electrical-pcb-pcba",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T17:06:20.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173181",
-   "title": "Staff Software Engineer",
-   "company": "AudioEye",
-   "url": "https://jobicy.com/jobs/173181-staff-software-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T17:05:48.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173178",
-   "title": "Full Stack AI Engineer",
-   "company": "3Y Health",
-   "url": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
-   "location": "Canada",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T16:56:12.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173174",
-   "title": "C++ Developer",
-   "company": "Teramind",
-   "url": "https://jobicy.com/jobs/173174-c-developer",
-   "location": "Romania",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T16:50:49.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173172",
-   "title": "AI Champion",
-   "company": "Teramind",
-   "url": "https://jobicy.com/jobs/173172-ai-champion",
-   "location": "Bulgaria",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T16:50:27.000Z",
-   "source": "Jobicy"
-  },
-  {
    "id": "remoteok-1139579",
    "title": "Principal Enterprise Strategist - Services Engagement",
    "company": "CDW",
@@ -1124,149 +1597,6 @@
    "source": "Remote OK"
   },
   {
-   "id": "jobicy-173144",
-   "title": "Staff Software Engineer, Backend (Identity International)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/173144-staff-software-engineer-backend-identity-international",
-   "location": "Spain",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T14:25:48.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173141",
-   "title": "Software Engineer II, Full stack (Open Banking)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/173141-software-engineer-ii-full-stack-open-banking",
-   "location": "UK",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T14:18:16.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173109",
-   "title": "Senior/Staff Software Engineer, Data Pipeline",
-   "company": "Bloomreach",
-   "url": "https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2",
-   "location": "Europe",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T12:07:38.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173068",
-   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
-   "company": "Truelogic",
-   "url": "https://jobicy.com/jobs/173068-senior-back-end-engineer-net-azure-creative-media-social-mexico-2",
-   "location": "Mexico",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T09:37:23.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173066",
-   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
-   "company": "Truelogic",
-   "url": "https://jobicy.com/jobs/173066-senior-back-end-engineer-net-azure-creative-media-social-brazil-2",
-   "location": "Brazil",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T09:37:19.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173058",
-   "title": "Senior Software Engineer, Autonomy Actions Sustaining",
-   "company": "Motional",
-   "url": "https://jobicy.com/jobs/173058-senior-software-engineer-autonomy-actions-sustaining",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T08:26:16.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173051",
-   "title": "Senior Motion Planning Engineer - Safety-Layer",
-   "company": "Motional",
-   "url": "https://jobicy.com/jobs/173051-senior-motion-planning-engineer-safety-layer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T08:26:08.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173050",
-   "title": "Software Engineer II, Backend",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/173050-software-engineer-ii-backend",
-   "location": "UK",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T07:56:53.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173040",
-   "title": "Senior Software Engineer - Search Infrastructure",
-   "company": "Algolia",
-   "url": "https://jobicy.com/jobs/173040-senior-software-engineer-search-infrastructure-2",
-   "location": "France",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T07:41:35.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173028",
-   "title": "Senior Motion Planning Engineer",
-   "company": "Motional",
-   "url": "https://jobicy.com/jobs/173028-senior-motion-planning-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T06:20:19.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-173025",
-   "title": "Senior Engineer",
-   "company": "Motional",
-   "url": "https://jobicy.com/jobs/173025-senior-engineer-3",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T06:17:44.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172997",
-   "title": "AI Engineer (Remote - Contractor)",
-   "company": "Masabi",
-   "url": "https://jobicy.com/jobs/172997-ai-engineer-remote-contractor-2",
-   "location": "Romania",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T05:17:58.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172992",
-   "title": "AI Engineer (FTC)",
-   "company": "Masabi",
-   "url": "https://jobicy.com/jobs/172992-ai-engineer-ftc-2",
-   "location": "UK",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T05:17:29.000Z",
-   "source": "Jobicy"
-  },
-  {
    "id": "remoteok-1139563",
    "title": "Product Manager - AI Inference & Model Serving",
    "company": "Mirantis",
@@ -1278,50 +1608,6 @@
    "source": "Remote OK"
   },
   {
-   "id": "jobicy-172963",
-   "title": "QA/Test Engineer",
-   "company": "Oddball",
-   "url": "https://jobicy.com/jobs/172963-qa-test-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T02:17:21.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172961",
-   "title": "Full Stack Engineer",
-   "company": "Oddball",
-   "url": "https://jobicy.com/jobs/172961-full-stack-engineer-3",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T02:17:06.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172958",
-   "title": "Front End Accessibility Engineer",
-   "company": "Oddball",
-   "url": "https://jobicy.com/jobs/172958-front-end-accessibility-engineer",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T02:16:47.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172955",
-   "title": "Digital Solutions Architect",
-   "company": "Oddball",
-   "url": "https://jobicy.com/jobs/172955-digital-solutions-architect",
-   "location": "USA",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T02:16:43.000Z",
-   "source": "Jobicy"
-  },
-  {
    "id": "remoteok-1139562",
    "title": "Product Manager, AI Inference Infrastructure",
    "company": "Mirantis",
@@ -1331,50 +1617,6 @@
    "fresher": false,
    "postedAt": "2026-12-29T02:00:15.000Z",
    "source": "Remote OK"
-  },
-  {
-   "id": "jobicy-172943",
-   "title": "Senior Software Engineer, Fullstack (Repayments UX)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/172943-senior-software-engineer-fullstack-repayments-ux",
-   "location": "Poland",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T01:21:24.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172942",
-   "title": "Senior Software Engineer, Fullstack (International Accelerator)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator",
-   "location": "Poland",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T01:21:08.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172940",
-   "title": "Senior Software Engineer, Backend (International Payments)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/172940-senior-software-engineer-backend-international-payments",
-   "location": "UK",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T01:20:44.000Z",
-   "source": "Jobicy"
-  },
-  {
-   "id": "jobicy-172938",
-   "title": "Senior Software Engineer, Backend (Identity International)",
-   "company": "Affirm",
-   "url": "https://jobicy.com/jobs/172938-senior-software-engineer-backend-identity-international",
-   "location": "UK",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-29T01:20:42.000Z",
-   "source": "Jobicy"
   },
   {
    "id": "remoteok-1139560",
@@ -1740,17 +1982,6 @@
    "source": "Remote OK"
   },
   {
-   "id": "remoteok-1139453",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "CrowdStrike",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-   "location": "Asia",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-23T04:40:22.000Z",
-   "source": "Remote OK"
-  },
-  {
    "id": "remoteok-1139451",
    "title": "Senior Forward Deployed Engineer",
    "company": "Vultr",
@@ -1770,72 +2001,6 @@
    "openToIndia": "no",
    "fresher": false,
    "postedAt": "2026-12-23T03:40:21.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139447",
-   "title": "Senior Staff Software Engineer (R14418)",
-   "company": "Oportun",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-   "location": "Asia",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-23T02:40:22.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139441",
-   "title": "Staff Software Engineer - Backend",
-   "company": "agiloft",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
-   "location": "US Only",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-23T00:40:20.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139438",
-   "title": "Solutions Engineer Management (India, Bangalore, Remote)",
-   "company": "Broadcom",
-   "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-   "location": "Asia",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-22T23:20:21.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139431",
-   "title": "Audit/Accounting AI Solutions Specialist",
-   "company": "Thomson Reuters",
-   "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-   "location": "US Only",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-22T21:20:21.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139430",
-   "title": "Monitoring Engineer",
-   "company": "Unisys",
-   "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
-   "location": "US Only",
-   "openToIndia": "no",
-   "fresher": false,
-   "postedAt": "2026-12-22T21:00:21.000Z",
-   "source": "Remote OK"
-  },
-  {
-   "id": "remoteok-1139429",
-   "title": "GCP Cloud Administrator",
-   "company": "Rackspace",
-   "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
-   "location": "Asia",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-12-22T20:40:21.000Z",
    "source": "Remote OK"
   },
   {
@@ -1935,17 +2100,6 @@
    "openToIndia": "yes",
    "fresher": false,
    "postedAt": "2026-12-02T20:02:27.000Z",
-   "source": "Remotive"
-  },
-  {
-   "id": "remotive-2091165",
-   "title": "Full-Stack Developer",
-   "company": "Fluence International, Inc.",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "location": "Worldwide",
-   "openToIndia": "yes",
-   "fresher": false,
-   "postedAt": "2026-11-29T18:56:57.000Z",
    "source": "Remotive"
   }
  ],
@@ -2047,18 +2201,16 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-32231",
-   "title": "Zyrelyx Global AI Hackathon",
-   "organizer": "Zyrelyx",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "id": "devpost-32103",
+   "title": "Syntax Hacks 2026",
+   "organizer": "Syntax Hacks Team",
+   "url": "https://syntax-hacks-2026.devpost.com/",
    "location": "Online",
-   "dates": "Dec 01 - 31, 2026",
+   "dates": "Dec 14, 2026 - Jan 17, 2027",
    "state": "open",
-   "prize": "$14,375",
+   "prize": "$0",
    "themes": [
-    "Machine Learning/AI",
-    "Open Ended",
-    "Web"
+    "Open Ended"
    ],
    "source": "Devpost"
   },
@@ -2075,20 +2227,6 @@
     "Education",
     "Machine Learning/AI",
     "Web"
-   ],
-   "source": "Devpost"
-  },
-  {
-   "id": "devpost-32103",
-   "title": "Syntax Hacks 2026",
-   "organizer": "Syntax Hacks Team",
-   "url": "https://syntax-hacks-2026.devpost.com/",
-   "location": "Online",
-   "dates": "Dec 14, 2026 - Jan 17, 2027",
-   "state": "open",
-   "prize": "$0",
-   "themes": [
-    "Open Ended"
    ],
    "source": "Devpost"
   },
@@ -2125,22 +2263,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-31905",
-   "title": "Teens in AI Global Challenge 2027",
-   "organizer": "Teens in AI",
-   "url": "https://teens-in-ai.devpost.com/",
-   "location": "Online",
-   "dates": "Nov 15, 2026 - Feb 15, 2027",
-   "state": "open",
-   "prize": "$0",
-   "themes": [
-    "Databases",
-    "Web",
-    "Beginner Friendly"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-31873",
    "title": "HackOut! 2027",
    "organizer": "BranchOut!",
@@ -2153,6 +2275,22 @@
     "Quantum",
     "Beginner Friendly",
     "Social Good"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-31905",
+   "title": "Teens in AI Global Challenge 2027",
+   "organizer": "Teens in AI",
+   "url": "https://teens-in-ai.devpost.com/",
+   "location": "Online",
+   "dates": "Nov 15, 2026 - Feb 15, 2027",
+   "state": "open",
+   "prize": "$0",
+   "themes": [
+    "Databases",
+    "Web",
+    "Beginner Friendly"
    ],
    "source": "Devpost"
   },
@@ -2189,12 +2327,26 @@
    "source": "Devpost"
   },
   {
+   "id": "devpost-31134",
+   "title": "MACHINE AGE",
+   "organizer": "Paramam",
+   "url": "https://machineage.devpost.com/",
+   "location": "Online",
+   "dates": "Jan 01 - Mar 31, 2027",
+   "state": "open",
+   "prize": "$10,000",
+   "themes": [
+    "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
    "id": "devpost-32134",
    "title": "Dev Winter of Creativity",
    "organizer": "Hackspire AI",
    "url": "https://devwoc.devpost.com/",
    "location": "Online",
-   "dates": "Dec 02 - 31, 2026",
+   "dates": "Dec 02, 2026 - Jan 02, 2027",
    "state": "open",
    "prize": "$0",
    "themes": [
@@ -2253,18 +2405,16 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-30359",
-   "title": "CrackleHacks",
-   "organizer": "Hyperlattice",
-   "url": "https://cracklehacks.devpost.com/",
+   "id": "devpost-32340",
+   "title": "NUS FinTech Summit 2027",
+   "organizer": "NUS Fintech Society",
+   "url": "https://nus-fintech-summit-2027.devpost.com/",
    "location": "Online",
-   "dates": "Dec 20, 2026 - Jan 03, 2027",
+   "dates": "Dec 23, 2026 - Jan 12, 2027",
    "state": "open",
-   "prize": "$335",
+   "prize": "$0",
    "themes": [
-    "Education",
-    "Gaming",
-    "Web"
+    "Fintech"
    ],
    "source": "Devpost"
   },
@@ -2285,47 +2435,18 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-32340",
-   "title": "NUS FinTech Summit 2027",
-   "organizer": "NUS Fintech Society",
-   "url": "https://nus-fintech-summit-2027.devpost.com/",
+   "id": "devpost-30359",
+   "title": "CrackleHacks",
+   "organizer": "Hyperlattice",
+   "url": "https://cracklehacks.devpost.com/",
    "location": "Online",
-   "dates": "Dec 23, 2026 - Jan 12, 2027",
+   "dates": "Dec 20, 2026 - Jan 03, 2027",
    "state": "open",
-   "prize": "$0",
+   "prize": "$335",
    "themes": [
-    "Fintech"
-   ],
-   "source": "Devpost"
-  },
-  {
-   "id": "devpost-32267",
-   "title": "Global Open source competition (Elite Coders Winter of Code)",
-   "organizer": "elite coders",
-   "url": "https://ecwoc.devpost.com/",
-   "location": "Online",
-   "dates": "Nov 29 - Dec 31, 2026",
-   "state": "open",
-   "prize": "$0",
-   "themes": [
-    "Beginner Friendly",
-    "Low/No Code",
-    "Open Ended"
-   ],
-   "source": "Devpost"
-  },
-  {
-   "id": "devpost-27097",
-   "title": "evensonarisnord",
-   "organizer": "HoustonHacks2026",
-   "url": "https://evensonarisnord.devpost.com/",
-   "location": "Online",
-   "dates": "Dec 31, 2026",
-   "state": "open",
-   "prize": "$150",
-   "themes": [
-    "Communication",
-    "Databases"
+    "Education",
+    "Gaming",
+    "Web"
    ],
    "source": "Devpost"
   },
@@ -2346,18 +2467,18 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-31734",
-   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-   "organizer": "COLORSTACKatFIU",
-   "url": "https://305codefestdec2026.devpost.com/",
+   "id": "devpost-32495",
+   "title": "BeyondTomorrow Summit",
+   "organizer": "beyond Tomorrow Summit",
+   "url": "https://beyondtomorrow-summit.devpost.com/",
    "location": "Online",
-   "dates": "Dec 01 - 31, 2026",
+   "dates": "Dec 29, 2026 - Jan 03, 2027",
    "state": "open",
-   "prize": "$0",
+   "prize": "$1,750",
    "themes": [
-    "Beginner Friendly",
-    "Cybersecurity",
-    "Education"
+    "Enterprise",
+    "Fintech",
+    "Health"
    ],
    "source": "Devpost"
   },
@@ -2394,20 +2515,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-32350",
-   "title": "CSAI RESEARCH | WINTER 26",
-   "organizer": "Cal Poly San Luis Obispo",
-   "url": "https://csai-research-winter-26.devpost.com/",
-   "location": "Online",
-   "dates": "Dec 08 - 31, 2026",
-   "state": "open",
-   "prize": "$1,000",
-   "themes": [
-    "Machine Learning/AI"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-32470",
    "title": "VentureForge: Winter Break Startup Challenge",
    "organizer": "GlobalInnovationLeague",
@@ -2420,22 +2527,6 @@
     "Beginner Friendly",
     "Low/No Code",
     "Social Good"
-   ],
-   "source": "Devpost"
-  },
-  {
-   "id": "devpost-32495",
-   "title": "BeyondTomorrow Summit",
-   "organizer": "beyond Tomorrow Summit",
-   "url": "https://beyondtomorrow-summit.devpost.com/",
-   "location": "Online",
-   "dates": "Dec 29, 2026 - Jan 03, 2027",
-   "state": "open",
-   "prize": "$1,750",
-   "themes": [
-    "Enterprise",
-    "Fintech",
-    "Health"
    ],
    "source": "Devpost"
   },
@@ -2472,18 +2563,66 @@
    "source": "Devpost"
   },
   {
+   "id": "devpost-32209",
+   "title": "JanHacks™ 2027",
+   "organizer": "JanHacks",
+   "url": "https://janhacks-2027.devpost.com/",
+   "location": "Online",
+   "dates": "Jan 01 - Mar 01, 2027",
+   "state": "open",
+   "prize": "$0",
+   "themes": [
+    "Beginner Friendly",
+    "Design",
+    "Open Ended"
+   ],
+   "source": "Devpost"
+  },
+  {
    "id": "devpost-32483",
    "title": "UEC BuildFest",
    "organizer": "not yet",
    "url": "https://uec-buildfest.devpost.com/",
    "location": "Online",
-   "dates": "Dec 27, 2026 - Jan 03, 2027",
+   "dates": "Dec 27, 2026 - Jan 20, 2027",
    "state": "open",
    "prize": "₹ 0",
    "themes": [
     "Blockchain",
     "Cybersecurity",
     "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-32031",
+   "title": "Steel City Codes Healthcare Hackathon",
+   "organizer": "Steel City Codes",
+   "url": "https://scc-healthcare-hackathon.devpost.com/",
+   "location": "Online",
+   "dates": "Jan 01 - 15, 2027",
+   "state": "open",
+   "prize": "$680",
+   "themes": [
+    "Beginner Friendly",
+    "Health",
+    "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-32237",
+   "title": "New years goal hackothon",
+   "organizer": "shrimat koti",
+   "url": "https://thanksgiving-code.devpost.com/",
+   "location": "Online",
+   "dates": "Jan 01 - 07, 2027",
+   "state": "open",
+   "prize": "$0",
+   "themes": [
+    "Education",
+    "Productivity",
+    "Social Good"
    ],
    "source": "Devpost"
   },
@@ -2499,20 +2638,6 @@
    "themes": [
     "Enterprise",
     "IoT",
-    "Machine Learning/AI"
-   ],
-   "source": "Devpost"
-  },
-  {
-   "id": "devpost-31134",
-   "title": "MACHINE AGE",
-   "organizer": "Paramam",
-   "url": "https://machineage.devpost.com/",
-   "location": "Online",
-   "dates": "Jan 01 - Mar 31, 2027",
-   "state": "upcoming",
-   "prize": "$10,000",
-   "themes": [
     "Machine Learning/AI"
    ],
    "source": "Devpost"
@@ -2678,22 +2803,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-32377",
-   "title": "Moss Inference Hackathon (Bengaluru Edition)",
-   "organizer": "Moss",
-   "url": "https://moss-inference-hackathon-blb.devpost.com/",
-   "location": "OJone Building, Bengaluru. ",
-   "dates": "Jan 13 - 19, 2027",
-   "state": "upcoming",
-   "prize": "₹ 50,000",
-   "themes": [
-    "Databases",
-    "Machine Learning/AI",
-    "Robotic Process Automation"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-32320",
    "title": "Interloop AI Hackathon",
    "organizer": "Interloop Consulting",
@@ -2706,6 +2815,22 @@
     "Cybersecurity",
     "E-commerce/Retail",
     "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-32377",
+   "title": "Moss Inference Hackathon (Bengaluru Edition)",
+   "organizer": "Moss",
+   "url": "https://moss-inference-hackathon-blb.devpost.com/",
+   "location": "OJone Building, Bengaluru. ",
+   "dates": "Jan 13 - 19, 2027",
+   "state": "upcoming",
+   "prize": "₹ 50,000",
+   "themes": [
+    "Databases",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
    ],
    "source": "Devpost"
   },
@@ -2758,22 +2883,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-31918",
-   "title": "HackTCNJ 2027",
-   "organizer": "HackTCNJ",
-   "url": "https://hacktcnj-2027.devpost.com/",
-   "location": "The College of New Jersey ",
-   "dates": "Feb 27 - 28, 2027",
-   "state": "upcoming",
-   "prize": "$0",
-   "themes": [
-    "Beginner Friendly",
-    "Cybersecurity",
-    "Design"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-32360",
    "title": "Students in AI Build Challenge",
    "organizer": "Students in AI",
@@ -2786,6 +2895,22 @@
     "Beginner Friendly",
     "Machine Learning/AI",
     "Social Good"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-31918",
+   "title": "HackTCNJ 2027",
+   "organizer": "HackTCNJ",
+   "url": "https://hacktcnj-2027.devpost.com/",
+   "location": "The College of New Jersey ",
+   "dates": "Feb 27 - 28, 2027",
+   "state": "upcoming",
+   "prize": "$0",
+   "themes": [
+    "Beginner Friendly",
+    "Cybersecurity",
+    "Design"
    ],
    "source": "Devpost"
   },
@@ -2838,22 +2963,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-31141",
-   "title": "HackStorm 3.0: Sense, Think and Act",
-   "organizer": "HackStorm",
-   "url": "https://hackstorm3.devpost.com/",
-   "location": "San Francisco, California, USA",
-   "dates": "Jan 15 - 17, 2027",
-   "state": "upcoming",
-   "prize": "$5,200",
-   "themes": [
-    "DevOps",
-    "IoT",
-    "Robotic Process Automation"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-32346",
    "title": "DeFy'27",
    "organizer": "VIT Chennai",
@@ -2866,6 +2975,22 @@
     "Beginner Friendly",
     "Blockchain",
     "Open Ended"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-31141",
+   "title": "HackStorm 3.0: Sense, Think and Act",
+   "organizer": "HackStorm",
+   "url": "https://hackstorm3.devpost.com/",
+   "location": "San Francisco, California, USA",
+   "dates": "Jan 15 - 17, 2027",
+   "state": "upcoming",
+   "prize": "$5,200",
+   "themes": [
+    "DevOps",
+    "IoT",
+    "Robotic Process Automation"
    ],
    "source": "Devpost"
   },
@@ -2886,22 +3011,6 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-28304",
-   "title": "Hoya Hacks 2027",
-   "organizer": "Hoya Hacks",
-   "url": "https://hoya-hacks-2027.devpost.com/",
-   "location": "Healey Family Student Center",
-   "dates": "Jan 22 - 24, 2027",
-   "state": "upcoming",
-   "prize": "$0",
-   "themes": [
-    "Beginner Friendly",
-    "Open Ended",
-    "Social Good"
-   ],
-   "source": "Devpost"
-  },
-  {
    "id": "devpost-32082",
    "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
    "organizer": "DevNetwork",
@@ -2918,18 +3027,18 @@
    "source": "Devpost"
   },
   {
-   "id": "devpost-32209",
-   "title": "JanHacks™ 2027",
-   "organizer": "JanHacks",
-   "url": "https://janhacks-2027.devpost.com/",
-   "location": "Online",
-   "dates": "Jan 01 - Mar 01, 2027",
+   "id": "devpost-28304",
+   "title": "Hoya Hacks 2027",
+   "organizer": "Hoya Hacks",
+   "url": "https://hoya-hacks-2027.devpost.com/",
+   "location": "Healey Family Student Center",
+   "dates": "Jan 22 - 24, 2027",
    "state": "upcoming",
    "prize": "$0",
    "themes": [
     "Beginner Friendly",
-    "Design",
-    "Open Ended"
+    "Open Ended",
+    "Social Good"
    ],
    "source": "Devpost"
   },
@@ -2946,6 +3055,22 @@
     "Beginner Friendly",
     "IoT",
     "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-32438",
+   "title": "United Hacks V10",
+   "organizer": "Hack United",
+   "url": "https://unitedhacksv10.devpost.com/",
+   "location": "Online",
+   "dates": "Jan 07 - 09, 2028",
+   "state": "upcoming",
+   "prize": "$18,950",
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Open Ended"
    ],
    "source": "Devpost"
   },
@@ -3058,6 +3183,37 @@
     "Beginner Friendly",
     "Social Good",
     "DevOps"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-31612",
+   "title": "NTU Beyond Binary Techathon 2027",
+   "organizer": "NTU Women In Tech",
+   "url": "https://ntu-beyond-binary-2027.devpost.com/",
+   "location": "Singapore",
+   "dates": "Feb 09 - 13, 2027",
+   "state": "upcoming",
+   "prize": "$10,000",
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "source": "Devpost"
+  },
+  {
+   "id": "devpost-31522",
+   "title": "WiCS Hackathon",
+   "organizer": "MLH",
+   "url": "https://wics-hackathon.devpost.com/",
+   "location": "Online",
+   "dates": "Feb 28 - Mar 02, 2027",
+   "state": "upcoming",
+   "prize": "$0",
+   "themes": [
+    "Beginner Friendly",
+    "Design",
+    "Education"
    ],
    "source": "Devpost"
   }
