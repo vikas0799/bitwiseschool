@@ -77,7 +77,7 @@ const CoursesPage = () => {
           </div>
 
           {visible.length > 0 ? (
-            <Stagger key={`${filter}-${query}`} className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <Stagger inView={false} className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {visible.map((course) => (
                 <StaggerItem key={course.id} className="h-full">
                   <CourseCard course={course} />

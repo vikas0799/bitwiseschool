@@ -61,7 +61,7 @@ const Blog = () => {
           </div>
 
           {posts.length > 0 ? (
-            <Stagger key={`${category}-${query}`} className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <Stagger inView={false} className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {posts.map((post) => (
                 <StaggerItem key={post.id} className="h-full">
                   <BlogCard post={post} />
